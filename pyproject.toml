@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "djangocms-plandalf"
+version = "1.0.0"
+description = "Plandalf Checkouts and Deadline timers for django CMS"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+dependencies = ["django-cms>=5.0,<5.2", "django-sekizai>=4", "Django>=5.2,<6.2"]
+classifiers = ["Framework :: Django", "Programming Language :: Python :: 3"]
+
+[project.urls]
+Source = "https://github.com/plandalf/djangocms-plandalf"
+
+[tool.setuptools.packages.find]
+include = ["djangocms_plandalf*"]
+
+[tool.ruff.lint]
+extend-select = ["I"]
+
+[tool.ruff.lint.per-file-ignores]
+"*/migrations/*.py" = ["RUF012"]
+[tool.setuptools.package-data]
+djangocms_plandalf = ["templates/*/*.html", "static/*/*.png"]

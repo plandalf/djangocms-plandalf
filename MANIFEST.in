@@ -1,0 +1,3 @@
+include CHANGELOG.md test.sh
+recursive-include tests *.py *.html
+exclude STORE.md sandbox.sh

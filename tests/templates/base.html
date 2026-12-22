@@ -1,0 +1,6 @@
+{% load cms_tags sekizai_tags %}<!doctype html>
+<html lang="en"><head><title>{% page_attribute "page_title" %}</title>{% render_block "css" %}</head>
+<body>{% cms_toolbar %}<main><h1>{% page_attribute "title" %}</h1>
+{% placeholder "content" %}</main>
+{% include "djangocms_plandalf/sitewide.html" %}
+{% render_block "js" %}</body></html>
